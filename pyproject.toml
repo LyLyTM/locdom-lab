@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "locdom-lab"
+version = "0.1.0"
+description = "Mo phong local locating-domination tren luoi tam giac: mat do toi thieu 21/95, hai mau tuan hoan toi uu S95/S190, excess tren torus, oracle hitting-set exact, seam construction"
+requires-python = ">=3.10"
+
+[tool.setuptools]
+packages = ["locdom_lab"]
